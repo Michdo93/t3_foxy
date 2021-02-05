@@ -44,9 +44,9 @@ WAFFLE_MAX_LIN_VEL = 0.26
 WAFFLE_MAX_ANG_VEL = 1.82
 
 LIN_VEL_STEP_SIZE = 0.01
-ANG_VEL_STEP_SIZE = 0.1
+ANG_VEL_STEP_SIZE = 0.2
 
-TURTLEBOT3_MODEL = os.environ['TURTLEBOT3_MODEL']
+TURTLEBOT3_MODEL = 'waffle'
 
 msg = """
 Control Your TurtleBot3!
@@ -167,10 +167,10 @@ def main():
                 target_angular_velocity  = 0.0
                 control_angular_velocity = 0.0
                 print_vels(target_linear_velocity, target_angular_velocity)
-            elif key == '' :
-                target_angular_velocity  = 0.0
-                control_angular_velocity = 0.0
-                print_vels(target_linear_velocity, target_angular_velocity)
+            #elif key == '' :
+            #    target_angular_velocity  = 0.0
+            #    print_vels(target_linear_velocity, target_angular_velocity)
+            #    control_angular_velocity = 0.0
             else:
                 if (key == '\x03'):
                     break
