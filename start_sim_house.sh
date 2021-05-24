@@ -9,4 +9,7 @@ sudo rm -r /home/user/.ros
 export GAZEBO_RESOURCE_PATH=/home/user/simulation_ws/src/turtlebot3_simulations/turtlebot3_gazebo:${GAZEBO_RESOURCE_PATH}
 export GAZEBO_MODEL_PATH=/home/user/simulation_ws/src/turtlebot3_simulations/turtlebot3_gazebo/models:${GAZEBO_MODEL_PATH}
 export TURTLEBOT3_MODEL=waffle
+
 ros2 launch turtlebot3_gazebo turtlebot3_house.launch.py
+
+
