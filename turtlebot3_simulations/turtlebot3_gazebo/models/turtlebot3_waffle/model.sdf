@@ -3,19 +3,32 @@
   <model name="turtlebot3_waffle">  
   <pose>0.0 0.0 0.0 0.0 0.0 0.0</pose>
 
-    <link name="base_footprint"/>
+    <link name="base_footprint">
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <inertia>
+          <ixx>4.5666666666666665e-08</ixx>
+          <ixy>0.000</ixy>
+          <ixz>0.000</ixz>
+          <iyy>4.5666666666666665e-08</iyy>
+          <iyz>0.000</iyz>
+          <izz>4.5666666666666665e-08</izz>
+        </inertia>
+        <mass>0.001</mass>
+      </inertial>
+    </link>
 
     <link name="base_link">
 
       <inertial>
         <pose>-0.064 0 0.048 0 0 0</pose>
         <inertia>
-          <ixx>0.001</ixx>
+          <ixx>0.006512166666666667</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.001</iyy>
+          <iyy>0.006512166666666667</iyy>
           <iyz>0.000</iyz>
-          <izz>0.001</izz>
+          <izz>0.011704166666666668</izz>
         </inertia>
         <mass>1.0</mass>
       </inertial>
@@ -43,6 +56,22 @@
 
     <!---->
     <link name="imu_link">
+
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <inertia>
+          <ixx>4.5666666666666665e-08</ixx>
+          <ixy>0.000</ixy>
+          <ixz>0.000</ixz>
+          <iyy>4.5666666666666665e-08</iyy>
+          <iyz>0.000</iyz>
+          <izz>4.5666666666666665e-08</izz>
+        </inertia>
+        <mass>0.001</mass>
+      </inertial>
+
+
+
       <sensor name="tb3_imu" type="imu">
         <always_on>true</always_on>
         <update_rate>200</update_rate>
@@ -171,12 +200,12 @@
       <inertial>
         <pose>0.0 0.144 0.023 -1.57 0 0</pose>
         <inertia>
-          <ixx>0.001</ixx>
+          <ixx>2.9925000000000002e-05</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.001</iyy>
+          <iyy>2.9925000000000002e-05</iyy>
           <iyz>0.000</iyz>
-          <izz>0.001</izz>
+          <izz>5.445000000000001e-05</izz>
         </inertia>
         <mass>0.1</mass>
       </inertial>
@@ -229,12 +258,12 @@
       <inertial>
         <pose>0.0 -0.144 0.023 -1.57 0 0</pose>
         <inertia>
-          <ixx>0.001</ixx>
+          <ixx>2.9925000000000002e-05</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.001</iyy>
+          <iyy>2.9925000000000002e-05</iyy>
           <iyz>0.000</iyz>
-          <izz>0.001</izz>
+          <izz>5.445000000000001e-05</izz>
         </inertia>
         <mass>0.1</mass>
       </inertial>
@@ -287,12 +316,12 @@
       <inertial>
         <mass>0.001</mass>
         <inertia>
-          <ixx>0.00001</ixx>
+          <ixx>1e-08</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.00001</iyy>
+          <iyy>1e-08</iyy>
           <iyz>0.000</iyz>
-          <izz>0.00001</izz>
+          <izz>1e-08</izz>
         </inertia>
       </inertial>
       <collision name='collision'>
@@ -321,12 +350,12 @@
       <inertial>
         <mass>0.001</mass>
         <inertia>
-          <ixx>0.00001</ixx>
+          <ixx>1e-08</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.00001</iyy>
+          <iyy>1e-08</iyy>
           <iyz>0.000</iyz>
-          <izz>0.00001</izz>
+          <izz>1e-08</izz>
         </inertia>
       </inertial>
       <collision name='collision'>
@@ -350,30 +379,36 @@
       </collision>
     </link>
 
-    <link name="camera_link"/>
+    <link name="camera_link">
+      <inertial>
+        <pose>0 0 0 0 0 0</pose>
+        <inertia>
+          <ixx>4.5666666666666665e-08</ixx>
+          <ixy>0.000</ixy>
+          <ixz>0.000</ixz>
+          <iyy>4.5666666666666665e-08</iyy>
+          <iyz>0.000</iyz>
+          <izz>4.5666666666666665e-08</izz>
+        </inertia>
+        <mass>0.001</mass>
+      </inertial>
+
+    </link>
 
     <link name="camera_rgb_frame">
       <inertial>
-        <pose>0.069 -0.047 0.107 0 0 0</pose>
+        <pose>0 0 0 0 0 0</pose>
         <inertia>
-          <ixx>0.001</ixx>
+          <ixx>1.4486666666666666e-06</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.001</iyy>
+          <iyy>4.5666666666666665e-08</iyy>
           <iyz>0.000</iyz>
-          <izz>0.001</izz>
+          <izz>1.413666666666667e-06</izz>
         </inertia>
-        <mass>0.035</mass>
+        <mass>0.001</mass>
       </inertial>
 
-      <collision name="collision">
-        <pose>0 0.047 0 0 0 0</pose>
-        <geometry>
-          <box>
-            <size>0.008 0.130 0.022</size>
-          </box>
-        </geometry>
-      </collision>
       <pose>0.069 -0.047 0.107 0 0 0</pose>
       <sensor name="camera" type="camera">
         <always_on>true</always_on>
