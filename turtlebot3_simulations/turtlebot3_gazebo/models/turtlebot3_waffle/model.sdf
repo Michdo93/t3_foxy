@@ -34,8 +34,8 @@
         <geometry>
           <mesh>
             
-            <uri>model://turtlebot3_waffle/meshes/waffle_base.stl</uri>
-            <scale>0.001 0.001 0.001</scale>
+            <uri>model://turtlebot3_waffle/meshes/waffle_base_text.dae</uri>
+            <scale>1.0 1.0 1.0</scale>
           </mesh>
         </geometry>
       </visual>
@@ -100,12 +100,12 @@
       <inertial>
         <pose>-0.052 0 0.111 0 0 0</pose>
         <inertia>
-          <ixx>0.001</ixx>
+          <ixx>0.00020416666666666665</ixx>
           <ixy>0.000</ixy>
           <ixz>0.000</ixz>
-          <iyy>0.001</iyy>
+          <iyy>0.00020416666666666665</iyy>
           <iyz>0.000</iyz>
-          <izz>0.001</izz>
+          <izz>0.00015625000000000003</izz>
         </inertia>
         <mass>0.125</mass>
       </inertial>
@@ -124,8 +124,8 @@
         <pose>-0.064 0 0.121 0 0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://turtlebot3_waffle/meshes/lds.stl</uri>
-            <scale>0.001 0.001 0.001</scale>
+            <uri>model://turtlebot3_waffle/meshes/lds_text.dae</uri>
+            <scale>1.0 1.0 1.0</scale>
           </mesh>
         </geometry>
       </visual>
@@ -217,8 +217,8 @@
         <pose>0.0 0.144 0.023 0 0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://turtlebot3_waffle/meshes/left_tire.stl</uri>
-            <scale>0.001 0.001 0.001</scale>
+            <uri>model://turtlebot3_waffle/meshes/left_tire_text.dae</uri>
+            <scale>1.0 1.0 1.0</scale>
           </mesh>
         </geometry>
       </visual>
@@ -275,8 +275,8 @@
         <pose>0.0 -0.144 0.023 0 0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://turtlebot3_waffle/meshes/right_tire.stl</uri>
-            <scale>0.001 0.001 0.001</scale>
+            <uri>model://turtlebot3_waffle/meshes/right_tire_text.dae</uri>
+            <scale>1.0 1.0 1.0</scale>
           </mesh>
         </geometry>
       </visual>
