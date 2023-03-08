@@ -75,7 +75,7 @@ private:
         return;
       }
       // Move robot forward and send feedback
-      message = "Movint to the left left left...";
+      message = "Moving to the left left left...";
       move.linear.x = 0.3;
       move.angular.z = 0.3;
       publisher_->publish(move);
